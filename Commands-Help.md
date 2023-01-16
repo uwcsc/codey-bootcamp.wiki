@@ -4,11 +4,11 @@ You can call these commands by doing `.[command] [options...]`, or by typing `/`
 
 ## Mentor Commands
 
-### `.select / .track` - Select a new track
+### `.select / .track`
 
 Select a "new" track to create a 1-1 call with. Use this to switch the field you are calling in (e.g. Frontend -> Infra).
 
-### `.extend [time] / .time [time]` - Extend time
+### `.extend [time] / .time [time]`
 
 Extend the time by [time] minutes. If [time] is not specified, the timer will be extended by a default of **7** minutes.
 
@@ -16,8 +16,43 @@ Extend the time by [time] minutes. If [time] is not specified, the timer will be
 
 Moves the next mentee in line to your call.
 
-### `.kick / .remove / .boot` - Removes mentee
+### `.kick / .remove / .boot`
 
 Removes the current mentee in your call.
 
 ## Admin Commands
+
+These commands require a role with the "Administrator" permission.
+
+### `.ban [user] [reason] [days]`
+
+Bans a user for a specified reason. The optional parameter [days] specifies whether to delete messages from this user
+from the past [days] days.
+
+Recommendation: use the slash command (`/ban`) since this allows the reason to have spaces.
+
+### `.new-track [category] / .add-track [category]`
+
+Makes a new track with name [category]. 
+
+### `.remove-track [category] / .delete-track [category]`
+
+Removes a track with name [category].
+
+### `/set-feedback [feedback]`
+
+Set the feedback message shown to mentees. **You need to use the slash command for this, or the feedback will not be multiple words long.**
+Use [user] to denote the username of the mentee.
+
+### `.view-feedback`
+
+View the feedback message shown to mentees. Calling this will cause the bot to DM you the feedback message sent to mentees.
+
+### `.set-timer [timer] / .new-timer [timer]`
+
+Sets a new default duration (in minutes) for critiques. This must be between 5 and 100 minutes.
+
+### `.toggle-watch / .display-line`
+
+Toggles whether to update the waiting room info.
+
