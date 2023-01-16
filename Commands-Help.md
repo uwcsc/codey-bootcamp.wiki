@@ -39,14 +39,17 @@ Makes a new track with name [category].
 
 Removes a track with name [category].
 
-### `/set-feedback [feedback]`
+### `.set-feedback [feedback]`
 
-Set the feedback message shown to mentees. **You need to use the slash command for this, or the feedback will not be multiple words long.**
-Use [user] to denote the username of the mentee.
+Set the feedback message shown to mentees. Use [user] to denote the username of the mentee.
+
+(In the future, **you need to use the slash command for this, or the feedback cannot be multiple words long.**)
 
 ### `.view-feedback`
 
 View the feedback message shown to mentees. Calling this will cause the bot to DM you the feedback message sent to mentees.
+
+(Note: this is not currently available in the bot.)
 
 ### `.set-timer [timer] / .new-timer [timer]`
 
