@@ -1,6 +1,8 @@
 # Commands Help
 
-You can call these commands by doing `.[command] [options...]`, or by typing `/` and seeing the available commands.
+You can call these commands by doing `.[command] [options...]`, 
+
+*future: or by typing `/` and seeing the available commands.*
 
 ## Mentor Commands
 
